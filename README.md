@@ -18,6 +18,9 @@ Cat Translator 貓語翻譯機器人的官方介紹、使用教學與相關規�
 - **[Cat Translator 隱私權政策](./Cat%20Translator%20隱私權政策.md)**  
   資料收集項目、使用目的、本機儲存與安全防護說明。
 
+- **[第三方素材與版權聲明 (THIRD_PARTY_NOTICES.md)](./THIRD_PARTY_NOTICES.md)**  
+  Twemoji（CC BY 4.0）授權標示、已知作者但授權不明之素材清單，以及作者與授權未知素材說明。
+
 ---
 
 ## 相關連結
@@ -25,3 +28,9 @@ Cat Translator 貓語翻譯機器人的官方介紹、使用教學與相關規�
 - **官方 Discord 支援群**：https://discord.gg/AR2ASpG254
 - **邀請機器人**：https://discord.com/oauth2/authorize?client_id=1550870394150457515
 - **DCTW 機器人頁面**：https://dctw.xyz/bots/1550870394150457515/
+
+---
+
+## 素材與版權聲明
+
+本專案部分圖片、表情符號與梗圖素材來源未完全確認，僅供社群娛樂與功能展示使用。詳細來源與授權清單請參閱 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。如有意外侵權或未經授權使用之情形，請透過上方 Discord 支援群或參閱 [服務條款](./Cat%20Translator%20服務條款.md) 聯絡開發者，確認後將盡速移除或替換。
