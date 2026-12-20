@@ -23,9 +23,7 @@
 | :--- | :--- | :--- | :--- |
 | `picture/avatar_default_xmas.jpg`（聖誕帽素材） | StraiderG1（DeviantArt） | 授權未知／不明 | 僅標示 ©，未見免費再散布授權 |
 | `picture/meme_basil_clams.jpg` | 迷因瘸子（`@j5.meme`） | 授權未知／不明 | 依左下角浮水印標示 |
-| 粉髮惡魔娘系列（`econ_alcohol`、`econ_devil_icetea`、`econ_devil_girl`、`econ_hourly_mid_7`） | 《酒鬼女神的酒詭》梵·醺兒／Femme Soule | 授權不明 | 商業角色，未取得公開再散布授權 |
 | 藍髮女僕系列（`econ_ds_rice`、`econ_hourly_low_3`、`econ_hourly_mid_5`） | 原角色 DeepSeek 娘（CC BY-NC-SA 4.0） | 授權不明 | 具體二創圖片作者與授權不明 |
-| Nacho 系列（15 張） | 甘城なつき（Nachoneko） | 授權不明 | 商業 VTuber 人格，未取得公開再散布授權 |
 | 黃臉表情系列（33 張） | 跨平台（QQ／Bilibili／微博／微信）重疊素材 | 授權不明 | 逐張平台與公開再散布授權未確認 |
 
 ---
