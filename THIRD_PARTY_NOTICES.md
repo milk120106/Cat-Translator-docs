@@ -12,6 +12,7 @@
 | :--- | :--- | :--- | :--- |
 | `emoji/math_emoji/num_0.png` 至 `num_9.png` | Twemoji（https://github.com/twitter/twemoji） | CC BY 4.0（https://creativecommons.org/licenses/by/4.0/） | 藍底白字 keycap 數字圖 |
 | `emoji/math_emoji/emoji_gt_box.png`、`emoji_gt_symbol.png`、`emoji_lt_box.png`、`emoji_lt_symbol.png` | Twemoji（https://github.com/twitter/twemoji） | CC BY 4.0（https://creativecommons.org/licenses/by/4.0/） | 已修改顏色為 Discord blurple |
+| `emoji/ui_icons/ui_*.png`（15 張系統 UI 圖示） | Google Material Symbols（https://fonts.google.com/icons） | Apache License 2.0（https://www.apache.org/licenses/LICENSE-2.0） | 轉為白色圖示並加上圓角純色底塊 |
 
 ---
 
