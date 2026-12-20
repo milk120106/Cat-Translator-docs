@@ -1,6 +1,6 @@
 # Cat Translator 文件庫 (Cat-Translator-docs)
 
-Cat Translator 貓語翻譯機器人的官方介紹、使用教學與相關規範文件（版本：`v1.6.1`）。
+Cat Translator 貓語翻譯機器人的官方介紹、使用教學與相關規範文件（版本：`v1.6.1-20261220`）。
 
 ---
 
